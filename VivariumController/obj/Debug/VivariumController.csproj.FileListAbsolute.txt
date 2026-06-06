@@ -1,0 +1,10 @@
+M:\ENEL712\VivariumController\VivariumController\bin\Debug\VivariumController.exe.config
+M:\ENEL712\VivariumController\VivariumController\bin\Debug\VivariumController.exe
+M:\ENEL712\VivariumController\VivariumController\bin\Debug\VivariumController.pdb
+M:\ENEL712\VivariumController\VivariumController\obj\Debug\VivariumController.csproj.AssemblyReference.cache
+M:\ENEL712\VivariumController\VivariumController\obj\Debug\VivariumController.Properties.Resources.resources
+M:\ENEL712\VivariumController\VivariumController\obj\Debug\VivariumController.csproj.GenerateResource.cache
+M:\ENEL712\VivariumController\VivariumController\obj\Debug\VivariumController.csproj.CoreCompileInputs.cache
+M:\ENEL712\VivariumController\VivariumController\obj\Debug\VivariumController.exe
+M:\ENEL712\VivariumController\VivariumController\obj\Debug\VivariumController.pdb
+M:\ENEL712\VivariumController\VivariumController\obj\Debug\VivariumController.AquaGauge.resources
